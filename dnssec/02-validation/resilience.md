@@ -32,7 +32,7 @@ to avoid fragmentation for IPv4 and IPv6.
 
 In IPv6 the minimum MTU is 1280. The IP header needs 40 bytes. And the UDP header 8 bytes. That leaves 1232 bytes for the DNS data.
 
-[!NOTE]
+> [!NOTE]
 > The current recommendation is to configure EDNS0 packet size to 1232.
 
 ## Island Operations
