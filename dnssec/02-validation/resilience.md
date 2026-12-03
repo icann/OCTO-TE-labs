@@ -113,7 +113,7 @@ Serve-stale is a resolver configuration that allows the resolver to answer queri
 expired data. The resolver will try to refresh the expired data but until the refresh 
 succeeds or the serve-stale time is exceeded the resolver will continue using the old data.
 
-https://indico.dns-oarc.net/event/52/contributions/1151/attachments/1104/2292/Thinking%20About%20Serve%20Stale%20-%20OARC44.pdf
+[Thinking about Serve Stale](https://indico.dns-oarc.net/event/52/contributions/1151/attachments/1104/2292/Thinking%20About%20Serve%20Stale%20-%20OARC44.pdf)
 
 
 ## External Failure reasons
