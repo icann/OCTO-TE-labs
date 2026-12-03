@@ -167,7 +167,8 @@ When a client asks for an AAAA record and the destination has an IPv4 address bu
 In our lab:
 
 ```text
-ipv4only.%DOMAIN%.    IN A    %IPv4%```
+ipv4only.%DOMAIN%.    IN A    %IPv4%
+```
 
 but no AAAA record.
 
@@ -218,8 +219,6 @@ Please enable now DNS64 on resolv1 and resolv2:
 # Test DNS64 and NAT64 together
 
 Now let the application use DNS normally.
-
-Make sure your client is using `resolv1` as its recursive resolver.
 
 Run:
 
