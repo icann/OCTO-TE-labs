@@ -52,15 +52,15 @@ fair share of the resolvers resources.
 
 In `unbound.conf` please add the following statements to the server section
 ```
-    ratelimit: 1000;           # Max queries/sec per /64 IPv6 or /24 IPv4 (default 1000)
-    ratelimit-size: 4m;        # Hash table size (default 4m)
-    ratelimit-slabs: 2;        # Threads (power of 2; default 2)
-    ratelimit-factor: 10;      # Multiplier for slip (default 10)
-    ip-ratelimit: 100;         # Per-IP limit (default off)
-    ip-ratelimit-size: 4m;
-    ip-ratelimit-slabs: 2;
-    ip-ratelimit-factor: 10;
-    wait-limit: 700;           # Max waiting recursions per netblock (default 700)
-    wait-limit-cookie: 10000;  # Higher for cookie clients (default 10000)
+    ratelimit: 1000           # Max queries/sec per /64 IPv6 or /24 IPv4 (default 1000)
+    ratelimit-size: 4m        # Hash table size (default 4m)
+    ratelimit-slabs: 2        # Threads (power of 2; default 2)
+    ratelimit-factor: 10      # Multiplier for slip (default 10)
+    ip-ratelimit: 100         # Per-IP limit (default off)
+    ip-ratelimit-size: 4m
+    ip-ratelimit-slabs: 2
+    ip-ratelimit-factor: 10
+    wait-limit: 700           # Max waiting recursions per netblock (default 700)
+    wait-limit-cookie: 10000  # Higher for cookie clients (default 10000)
 ```
 
