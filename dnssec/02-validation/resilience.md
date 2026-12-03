@@ -64,7 +64,7 @@ As you can see, the domain is DNSSEC signed. Did you get the AD flag? Of course 
 
 Let's retrieve the public key
 ```
-dig internal dnskey +noall +nocomments +answer
+dig internal dnskey +noall +nocomments +answer +cd
 ```
 The output should look something like
 ```
