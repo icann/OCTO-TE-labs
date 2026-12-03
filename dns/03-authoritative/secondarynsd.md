@@ -11,11 +11,6 @@ nav_order: 4
 > The official NSD configuration reference manual can be found at
 > [https://nsd.docs.nlnetlabs.nl/en/latest/index.html](https://nsd.docs.nlnetlabs.nl/en/latest/index.html)
 
-> [!IMPORTANT]
-> Please check which one of the two secondaries ns1/ns2 you are 
-> configuring and replace ***NS?*** in the following configuration 
-> with the correct value.
-
 # Install NSD
 
 ```
